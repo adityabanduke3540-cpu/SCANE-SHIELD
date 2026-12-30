@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SCANE SHIELD | AI Security</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="top-header">
+    <div class="logo">🛡️ SCANE SHIELD</div>
+    <p>AI-Powered Cyber Security Platform</p>
+    <span class="system-status">● SYSTEM ONLINE</span>
+</header>
+
+<main>
+
+    <section class="hero">
+        <span class="tag">● INTELLIGENT ML SECURITY</span>
+
+        <h1>
+            Protect Yourself From
+            <span>Digital Threats</span>
+        </h1>
+
+        <p>
+            Scan suspicious messages and website URLs
+            using Machine Learning technology.
+        </p>
+    </section>
+
+    <section class="dashboard-title">
+        <h2>Security Dashboard</h2>
+        <p>Choose a scanner to analyze potential threats.</p>
+    </section>
+
+    <section class="scanner-grid">
+
+        <!-- MESSAGE SCANNER -->
+        <div class="scanner">
+            <div class="scanner-icon">💬</div>
+
+            <h2>Message Scanner</h2>
+
+            <p>
+                Analyze SMS, WhatsApp and other
+                suspicious text messages.
+            </p>
+
+            <textarea
+                id="message"
+                placeholder="Paste your message here..."
+            ></textarea>
+
+            <button
+                id="scanButton"
+                onclick="scanMessage()"
+            >
+                🛡️ SCAN MESSAGE
+            </button>
+
+            <div id="result" class="result-box">
+                <h3>Security Result</h3>
+                <p>Your message analysis will appear here.</p>
+            </div>
+        </div>
+
+        <!-- URL SCANNER -->
+        <div class="scanner">
+            <div class="scanner-icon">🔗</div>
+
+            <h2>URL Scanner</h2>
+
+            <p>
+                Analyze website links for
+                potential phishing indicators.
+            </p>
+
+            <input
+                type="text"
+                id="urlInput"
+                placeholder="Paste URL here..."
+            >
+
+            <button
+                id="urlButton"
+                onclick="scanURL()"
+            >
+                🔍 SCAN URL
+            </button>
+
+            <div id="urlResult" class="result-box">
+                <h3>URL Security Result</h3>
+                <p>Your URL analysis will appear here.</p>
+            </div>
+        </div>
+
+    </section>
+
+<!-- SECURITY STATISTICS DASHBOARD -->
+<section class="statistics">
+
+    <h2>📊 Security Statistics</h2>
+    <p>Overview of your scanning activity.</p>
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <h3 id="totalScans">0</h3>
+            <p>Total Scans</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 id="genuineCount">0</h3>
+            <p>Genuine</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 id="scamCount">0</h3>
+            <p>Scam / Phishing</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 id="suspiciousCount">0</h3>
+            <p>Suspicious</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 id="urlCount">0</h3>
+            <p>URL Scans</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- SCAN HISTORY -->
+    <section class="scanner history">
+
+        <div class="history-heading">
+            <div>
+                <h2>📋 Scan History</h2>
+                <p>Review your recent security scans.</p>
+            </div>
+
+            <button
+                class="clear-button"
+                onclick="clearHistory()"
+            >
+                Clear History
+            </button>
+        </div>
+
+        <div id="historyList">
+            <p>No scan history available yet.</p>
+        </div>
+
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+
+        <div class="feature">
+            <div class="feature-icon">🧠</div>
+            <h3>ML Detection</h3>
+            <p>
+                Machine Learning based
+                message classification.
+            </p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">🔗</div>
+            <h3>URL Analysis</h3>
+            <p>
+                Identify potential phishing
+                patterns in website links.
+            </p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">🔔</div>
+            <h3>Smart Alerts</h3>
+            <p>
+                Understand possible digital
+                security risks.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- DISCLAIMER -->
+    <section class="disclaimer">
+        <p>
+            ⚠️ Educational Prototype:
+            Predictions may be incorrect.
+            Always verify important messages and links independently.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <h3>🛡️ SCANE SHIELD</h3>
+
+    <p>AI-Powered Cyber Security Platform</p>
+
+    <p>© 2026 SCANE SHIELD | Educational Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
